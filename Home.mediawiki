@@ -1,0 +1,19 @@
+Welcome to the WebMP user manual!
+
+In this manual, you will know how to use WebMP, and how to make good use of it!
+
+== Versions ==
+WebMP is distributed in different forms and can run in different ways. But, what it is able to do really depends on how you run it.
+=== As an online webpage ===
+=== As a local webpage ===
+=== As a browser extension ===
+=== As a Electron application ===
+=== As a Cordova/WebView application ===
+
+== Manual ==
+* [[install|Getting started]]
+* [[use|How to use]]
+* [[config|In-depth configuring]]
+* [[customize|Importing, customizing and exporting fonts, images and color schemes]]
+* [[tools|Tools]]
+* [[media-server|Setting up a media server with WebMP]]
