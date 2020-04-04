@@ -34,5 +34,6 @@ You can download the packaged Cordova application from README.md and install it.
 * [[config|In-depth configuring]]
 * [[customize|Importing, customizing and exporting]]
 * [[recovery|Recovery]]
+* [[update|Update]]
 * [[tools|Tools]]
 * [[media-server|Setting up a media server with WebMP]]
